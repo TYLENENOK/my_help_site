@@ -1,0 +1,242 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Приют «Тёплый нос» — Помощь животным</title>
+    <link rel="stylesheet" href="style.css">
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link href="https://fonts.googleapis.com/css2?family=Nunito:wght@400;600;700;800&display=swap" rel="stylesheet">
+</head>
+<body>
+
+    <!-- ==================== HEADER ==================== -->
+    <header class="header">
+        <div class="container header__inner">
+            <a href="#" class="header__logo">
+                <span class="header__logo-icon">🐾</span>
+                <span class="header__logo-text">Тёплый нос</span>
+            </a>
+            <nav class="header__nav">
+                <a href="#animals" class="header__btn">Животные</a>
+                <a href="#contacts" class="header__btn header__btn--outline">Контакты</a>
+            </nav>
+        </div>
+    </header>
+
+    <!-- ==================== MAIN ==================== -->
+    <main class="main">
+        <div class="container">
+
+            <!-- Описание приюта -->
+            <section class="about" id="about">
+                <h1 class="about__title">Приют «Тёплый нос»</h1>
+                <p class="about__subtitle">Место, где бездомные животные обретают надежду</p>
+                <div class="about__card">
+                    <p class="about__text">
+                        Мы — негосударственный приют для кошек и собак, который существует благодаря неравнодушным людям.
+                        Сейчас под нашей опекой находится <strong>больше 80 животных</strong>: спасённые с улиц, после аварий,
+                        отказники и те, кого предали. Мы лечим, стерилизуем, вакцинируем и ищем каждому
+                        <strong>самый лучший дом</strong>.
+                    </p>
+                    <p class="about__text">
+                        Все собранные средства идут на корм, лечение, содержание вольеров и подготовку животных
+                        к пристройству. Каждый ваш рубль — это шанс на новую жизнь для пушистого друга.
+                        Присмотритесь к нашим подопечным — возможно, <strong>ваш будущий друг</strong> уже ждёт вас.
+                    </p>
+                    <div class="about__stats">
+                        <div class="about__stat">
+                            <span class="about__stat-number">80+</span>
+                            <span class="about__stat-label">подопечных</span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__stat-number">5 лет</span>
+                            <span class="about__stat-label">работы</span>
+                        </div>
+                        <div class="about__stat">
+                            <span class="about__stat-number">350+</span>
+                            <span class="about__stat-label">пристроено</span>
+                        </div>
+                    </div>
+                </div>
+            </section>
+
+            <!-- Животные -->
+            <section class="animals" id="animals">
+                <h2 class="animals__title">Наши подопечные</h2>
+                <p class="animals__subtitle">Познакомьтесь с теми, кому прямо сейчас нужна ваша помощь</p>
+                <div class="animals__grid">
+
+                    <!-- Карточка 1 -->
+                    <div class="animal-card">
+                        <div class="animal-card__image-wrapper">
+                            <img
+                                src="https://images.unsplash.com/photo-1514888286974-6c03e2ca1dba?w=600&h=400&fit=crop"
+                                alt="Рыжий кот Барсик"
+                                class="animal-card__img"
+                                loading="lazy"
+                            >
+                            <span class="animal-card__badge">Ищет дом</span>
+                        </div>
+                        <div class="animal-card__body">
+                            <h3 class="animal-card__name">Барсик</h3>
+                            <p class="animal-card__info">🐱 Кот • 2 года</p>
+                            <p class="animal-card__desc">Спокойный, ласковый рыжик. Найден в подвале с травмой лапки — сейчас полностью здоров.</p>
+                        </div>
+                    </div>
+
+                    <!-- Карточка 2 -->
+                    <div class="animal-card">
+                        <div class="animal-card__image-wrapper">
+                            <img
+                                src="https://images.unsplash.com/photo-1560807707-8cc77767d783?w=600&h=400&fit=crop"
+                                alt="Собака Джесси"
+                                class="animal-card__img"
+                                loading="lazy"
+                            >
+                            <span class="animal-card__badge animal-card__badge--medical">На лечении</span>
+                        </div>
+                        <div class="animal-card__body">
+                            <h3 class="animal-card__name">Джесси</h3>
+                            <p class="animal-card__info">🐶 Собака • 4 года</p>
+                            <p class="animal-card__desc">Добрая и преданная девочка. Сейчас проходит курс лечения от пироплазмоза.</p>
+                        </div>
+                    </div>
+
+                    <!-- Карточка 3 -->
+                    <div class="animal-card">
+                        <div class="animal-card__image-wrapper">
+                            <img
+                                src="https://images.unsplash.com/photo-1592194996308-7b43878e84a6?w=600&h=400&fit=crop"
+                                alt="Чёрный котёнок Черныш"
+                                class="animal-card__img"
+                                loading="lazy"
+                            >
+                            <span class="animal-card__badge">Ищет дом</span>
+                        </div>
+                        <div class="animal-card__body">
+                            <h3 class="animal-card__name">Черныш</h3>
+                            <p class="animal-card__info">🐱 Котёнок • 5 месяцев</p>
+                            <p class="animal-card__desc">Игривый и любопытный малыш. Вырос в приюте, очень ждёт свою семью.</p>
+                        </div>
+                    </div>
+
+                    <!-- Карточка 4 -->
+                    <div class="animal-card">
+                        <div class="animal-card__image-wrapper">
+                            <img
+                                src="https://images.unsplash.com/photo-1552053831-71594a27632d?w=600&h=400&fit=crop"
+                                alt="Золотистый ретривер Лорд"
+                                class="animal-card__img"
+                                loading="lazy"
+                            >
+                            <span class="animal-card__badge animal-card__badge--home">Скоро дома</span>
+                        </div>
+                        <div class="animal-card__body">
+                            <h3 class="animal-card__name">Лорд</h3>
+                            <p class="animal-card__info">🐶 Собака • 3 года</p>
+                            <p class="animal-card__desc">Благородный и умный пёс. Уже прошёл собеседование с будущими хозяевами!</p>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+        </div>
+    </main>
+
+    <!-- ==================== FOOTER ==================== -->
+    <footer class="footer" id="contacts">
+        <div class="container">
+            <div class="footer__wrapper">
+                <!-- Контактная информация -->
+                <div class="footer__info">
+                    <h2 class="footer__title">Контакты приюта</h2>
+                    <ul class="footer__contacts-list">
+                        <li class="footer__contact-item">
+                            <span class="footer__icon">📍</span>
+                            <span>г. Москва, ул. Лесная, д. 15, стр. 2</span>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__icon">📞</span>
+                            <a href="tel:+79991234567">+7 (999) 123-45-67</a>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__icon">✉️</span>
+                            <a href="mailto:help@warmnose.ru">help@warmnose.ru</a>
+                        </li>
+                        <li class="footer__contact-item">
+                            <span class="footer__icon">🕐</span>
+                            <span>Ежедневно с 10:00 до 19:00</span>
+                        </li>
+                    </ul>
+                    <p class="footer__note">Приезжайте знакомиться с животными — мы всегда рады гостям!</p>
+                </div>
+
+                <!-- Форма пожертвования -->
+                <div class="footer__form-wrapper">
+                    <h2 class="footer__form-title">Сделать пожертвование</h2>
+                    <p class="footer__form-subtitle">Ваша помощь спасёт жизни</p>
+                    <form class="donation-form" id="donationForm" action="#" method="POST">
+                        <div class="donation-form__field">
+                            <label for="email" class="donation-form__label">Введите почту</label>
+                            <input
+                                type="email"
+                                id="email"
+                                name="email"
+                                class="donation-form__input"
+                                placeholder="your@email.ru"
+                                required
+                            >
+                        </div>
+                        <div class="donation-form__field">
+                            <label for="name" class="donation-form__label">Имя</label>
+                            <input
+                                type="text"
+                                id="name"
+                                name="name"
+                                class="donation-form__input"
+                                placeholder="Ваше имя"
+                                required
+                            >
+                        </div>
+                        <div class="donation-form__field">
+                            <label for="amount" class="donation-form__label">Сумма пожертвования</label>
+                            <div class="donation-form__amount-wrapper">
+                                <input
+                                    type="number"
+                                    id="amount"
+                                    name="amount"
+                                    class="donation-form__input donation-form__input--amount"
+                                    placeholder="₽"
+                                    min="50"
+                                    required
+                                >
+                                <span class="donation-form__currency">₽</span>
+                            </div>
+                            <div class="donation-form__quick-amounts">
+                                <button type="button" class="quick-amount" data-amount="300">300 ₽</button>
+                                <button type="button" class="quick-amount" data-amount="500">500 ₽</button>
+                                <button type="button" class="quick-amount" data-amount="1000">1000 ₽</button>
+                                <button type="button" class="quick-amount" data-amount="3000">3000 ₽</button>
+                            </div>
+                        </div>
+                        <button type="submit" class="donation-form__submit">
+                            🐾 Помочь животным
+                        </button>
+                        <p class="donation-form__disclaimer">
+                            Нажимая кнопку, вы соглашаетесь на обработку персональных данных.
+                            Платёж безопасен.
+                        </p>
+                    </form>
+                </div>
+            </div>
+            <div class="footer__bottom">
+                <p>© 2025 Приют «Тёплый нос». Сделано с любовью к животным. ❤️</p>
+            </div>
+        </div>
+    </footer>
+
+    <!-- Подключение внешнего JavaScript-файла -->
+    <script src="script.js" defer></script>
+</body>
+</html>
